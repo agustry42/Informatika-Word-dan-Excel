@@ -1,0 +1,1257 @@
+<!doctype html>
+<html lang="id">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorial Microsoft Word &amp; Excel - Membuat Tabel</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .page {
+            min-height: 100%;
+            display: none;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        .step-card {
+            transition: all 0.3s ease;
+        }
+        
+        .step-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .quiz-option {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        
+        .quiz-option:hover {
+            background-color: #f3f4f6;
+        }
+        
+        .quiz-option.selected {
+            background-color: #dbeafe;
+            border-color: #3b82f6;
+        }
+        
+        .quiz-option.correct {
+            background-color: #dcfce7;
+            border-color: #16a34a;
+        }
+        
+        .quiz-option.incorrect {
+            background-color: #fee2e2;
+            border-color: #dc2626;
+        }
+        
+        .progress-bar {
+            transition: width 0.3s ease;
+        }
+        
+        .icon-word {
+            color: #2b579a;
+        }
+        
+        .icon-excel {
+            color: #217346;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="bg-gradient-to-br from-blue-50 to-indigo-100 font-sans">
+  <div class="container mx-auto px-4 py-6 max-w-6xl"><!-- Header -->
+   <header class="text-center mb-8">
+    <h1 id="main-title" class="text-4xl font-bold text-gray-800 mb-2">Tutorial Microsoft Word &amp; Excel</h1>
+    <p id="subtitle" class="text-xl text-gray-600 mb-6">Panduan Lengkap Membuat Tabel</p><!-- Navigation -->
+    <nav class="flex justify-center space-x-4 mb-6"><button onclick="showPage('materi')" id="nav-materi" class="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-colors"> 📚 Materi </button> <button onclick="showPage('langkah')" id="nav-langkah" class="px-6 py-3 bg-gray-300 text-gray-700 rounded-lg font-semibold hover:bg-gray-400 transition-colors"> 📋 Langkah-langkah </button> <button onclick="showPage('kuis')" id="nav-kuis" class="px-6 py-3 bg-gray-300 text-gray-700 rounded-lg font-semibold hover:bg-gray-400 transition-colors"> 🧠 Kuis </button>
+    </nav>
+   </header><!-- Halaman 1: Materi -->
+   <div id="page-materi" class="page active">
+    <div class="bg-white rounded-xl shadow-lg p-8">
+     <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">📖 Materi Pembelajaran</h2>
+     <div class="grid md:grid-cols-2 gap-8"><!-- Microsoft Word -->
+      <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-6">
+       <div class="flex items-center mb-4">
+        <div class="text-4xl icon-word mr-3">
+         📄
+        </div>
+        <h3 class="text-2xl font-bold text-blue-800">Microsoft Word</h3>
+       </div>
+       <div class="space-y-4">
+        <div>
+         <h4 class="font-semibold text-lg text-blue-700 mb-2">Pengertian Tabel di Word</h4>
+         <p class="text-gray-700">Tabel adalah kumpulan baris dan kolom yang digunakan untuk mengorganisir dan menampilkan data dalam format yang terstruktur dan mudah dibaca.</p>
+        </div>
+        <div>
+         <h4 class="font-semibold text-lg text-blue-700 mb-2">Fungsi Tabel</h4>
+         <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>Mengorganisir data secara sistematis</li>
+          <li>Membuat laporan dan dokumen lebih profesional</li>
+          <li>Memudahkan perbandingan informasi</li>
+          <li>Menyajikan data numerik dengan jelas</li>
+         </ul>
+        </div>
+        <div>
+         <h4 class="font-semibold text-lg text-blue-700 mb-2">Komponen Tabel</h4>
+         <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li><strong>Baris (Row):</strong> Susunan horizontal sel</li>
+          <li><strong>Kolom (Column):</strong> Susunan vertikal sel</li>
+          <li><strong>Sel (Cell):</strong> Pertemuan baris dan kolom</li>
+          <li><strong>Header:</strong> Judul kolom atau baris</li>
+         </ul>
+        </div>
+       </div>
+      </div><!-- Microsoft Excel -->
+      <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-lg p-6">
+       <div class="flex items-center mb-4">
+        <div class="text-4xl icon-excel mr-3">
+         📊
+        </div>
+        <h3 class="text-2xl font-bold text-green-800">Microsoft Excel</h3>
+       </div>
+       <div class="space-y-4">
+        <div>
+         <h4 class="font-semibold text-lg text-green-700 mb-2">Pengertian Tabel di Excel</h4>
+         <p class="text-gray-700">Tabel di Excel adalah struktur data yang memungkinkan pengelolaan, analisis, dan visualisasi data dengan fitur-fitur canggih seperti filter, sorting, dan formula.</p>
+        </div>
+        <div>
+         <h4 class="font-semibold text-lg text-green-700 mb-2">Keunggulan Excel</h4>
+         <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>Kalkulasi otomatis dengan formula</li>
+          <li>Filter dan sorting data</li>
+          <li>Grafik dan chart otomatis</li>
+          <li>Analisis data yang kompleks</li>
+         </ul>
+        </div>
+        <div>
+         <h4 class="font-semibold text-lg text-green-700 mb-2">Elemen Excel</h4>
+         <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li><strong>Worksheet:</strong> Lembar kerja</li>
+          <li><strong>Cell Reference:</strong> Alamat sel (A1, B2, dll)</li>
+          <li><strong>Range:</strong> Kumpulan sel (A1:C5)</li>
+          <li><strong>Formula Bar:</strong> Tempat menulis rumus</li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </div><!-- Perbandingan -->
+     <div class="mt-8 bg-gradient-to-r from-purple-50 to-pink-50 rounded-lg p-6">
+      <h3 class="text-2xl font-bold text-center mb-6 text-purple-800">🔄 Perbandingan Word vs Excel</h3>
+      <div class="overflow-x-auto">
+       <table class="w-full border-collapse border border-gray-300">
+        <thead>
+         <tr class="bg-purple-100">
+          <th class="border border-gray-300 px-4 py-3 text-left font-semibold">Aspek</th>
+          <th class="border border-gray-300 px-4 py-3 text-left font-semibold text-blue-700">Microsoft Word</th>
+          <th class="border border-gray-300 px-4 py-3 text-left font-semibold text-green-700">Microsoft Excel</th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td class="border border-gray-300 px-4 py-3 font-medium">Tujuan Utama</td>
+          <td class="border border-gray-300 px-4 py-3">Dokumen teks dan laporan</td>
+          <td class="border border-gray-300 px-4 py-3">Analisis dan kalkulasi data</td>
+         </tr>
+         <tr class="bg-gray-50">
+          <td class="border border-gray-300 px-4 py-3 font-medium">Fleksibilitas Layout</td>
+          <td class="border border-gray-300 px-4 py-3">Tinggi (bebas mengatur)</td>
+          <td class="border border-gray-300 px-4 py-3">Terbatas (grid tetap)</td>
+         </tr>
+         <tr>
+          <td class="border border-gray-300 px-4 py-3 font-medium">Kalkulasi</td>
+          <td class="border border-gray-300 px-4 py-3">Terbatas</td>
+          <td class="border border-gray-300 px-4 py-3">Sangat canggih</td>
+         </tr>
+         <tr class="bg-gray-50">
+          <td class="border border-gray-300 px-4 py-3 font-medium">Visualisasi Data</td>
+          <td class="border border-gray-300 px-4 py-3">Dasar</td>
+          <td class="border border-gray-300 px-4 py-3">Sangat lengkap</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div>
+   </div><!-- Halaman 2: Langkah-langkah -->
+   <div id="page-langkah" class="page">
+    <div class="bg-white rounded-xl shadow-lg p-8">
+     <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">📋 Langkah-langkah Membuat Tabel</h2><!-- Tab Navigation -->
+     <div class="flex justify-center mb-8">
+      <div class="bg-gray-100 rounded-lg p-1 flex"><button onclick="showTutorial('word')" id="tab-word" class="px-6 py-2 rounded-md font-semibold transition-colors bg-blue-600 text-white"> 📄 Microsoft Word </button> <button onclick="showTutorial('excel')" id="tab-excel" class="px-6 py-2 rounded-md font-semibold transition-colors text-gray-600 hover:text-gray-800"> 📊 Microsoft Excel </button>
+      </div>
+     </div><!-- Tutorial Word -->
+     <div id="tutorial-word" class="tutorial-content">
+      <div class="grid lg:grid-cols-2 gap-8">
+       <div class="space-y-6">
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">1</span>
+          <h3 class="text-lg font-semibold text-blue-800">Buka Microsoft Word</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik ikon Microsoft Word di desktop atau Start Menu</li>
+           <li>Pilih "Blank document" untuk dokumen baru</li>
+           <li>Atau buka dokumen yang sudah ada dengan Ctrl+O</li>
+           <li>Pastikan dokumen siap untuk diedit</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">2</span>
+          <h3 class="text-lg font-semibold text-blue-800">Posisikan Kursor</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik di tempat Anda ingin menyisipkan tabel</li>
+           <li>Pastikan kursor berada di posisi yang tepat</li>
+           <li>Jika perlu, tekan Enter untuk membuat baris baru</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">3</span>
+          <h3 class="text-lg font-semibold text-blue-800">Akses Menu Insert</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik tab "Insert" pada ribbon menu (baris kedua dari atas)</li>
+           <li>Tab Insert akan menampilkan berbagai pilihan penyisipan</li>
+           <li>Cari grup "Tables" di sebelah kiri ribbon</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">4</span>
+          <h3 class="text-lg font-semibold text-blue-800">Klik Tombol Table</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik tombol "Table" dengan ikon grid</li>
+           <li>Akan muncul dropdown dengan grid kotak-kotak</li>
+           <li>Untuk tabel kecil: gerakkan mouse pada grid</li>
+           <li>Untuk tabel besar: klik "Insert Table..."</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">5</span>
+          <h3 class="text-lg font-semibold text-blue-800">Tentukan Ukuran Tabel</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Metode 1 - Grid (untuk tabel kecil):</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Gerakkan mouse pada grid hingga highlight sesuai kebutuhan</li>
+           <li>Contoh: 3x4 berarti 3 kolom, 4 baris</li>
+           <li>Klik untuk membuat tabel</li>
+          </ul>
+          <p><strong>Metode 2 - Insert Table (untuk tabel besar):</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik "Insert Table..."</li>
+           <li>Masukkan jumlah kolom dan baris</li>
+           <li>Pilih "AutoFit behavior" sesuai kebutuhan</li>
+           <li>Klik OK</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
+         <div class="flex items-center mb-3"><span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">6</span>
+          <h3 class="text-lg font-semibold text-blue-800">Isi dan Format Tabel</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Mengisi Data:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik pada sel untuk mulai mengetik</li>
+           <li>Gunakan Tab untuk pindah ke sel berikutnya</li>
+           <li>Gunakan Shift+Tab untuk pindah ke sel sebelumnya</li>
+           <li>Gunakan panah keyboard untuk navigasi</li>
+          </ul>
+          <p><strong>Formatting:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik tab "Table Design" untuk style tabel</li>
+           <li>Klik tab "Layout" untuk mengatur struktur</li>
+           <li>Pilih style yang sesuai dari galeri</li>
+          </ul>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gray-50 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-4 text-center text-blue-800">🖼️ Ilustrasi Visual Lengkap</h3><!-- Step 1 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4 mb-4">
+         <div class="bg-blue-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 1-3: Interface Microsoft Word
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="bg-gray-100 p-2 rounded mb-2 text-xs">
+           <div class="flex justify-between items-center"><span>📄 Document1 - Microsoft Word</span> <span>🔲 ⬜ ❌</span>
+           </div>
+          </div>
+          <div class="flex space-x-4 text-sm mb-2 border-b pb-2"><span class="text-gray-500">File</span> <span class="text-gray-500">Home</span> <span class="bg-blue-100 px-2 py-1 rounded font-semibold text-blue-700">Insert</span> <span class="text-gray-500">Design</span> <span class="text-gray-500">Layout</span>
+          </div>
+          <div class="border-t pt-2">
+           <div class="flex items-center space-x-2">
+            <div class="border-2 border-blue-500 bg-blue-50 px-3 py-2 rounded"><button class="bg-blue-500 text-white px-3 py-1 rounded text-sm hover:bg-blue-600 transition-colors">📊 Table</button>
+            </div><span class="text-xs text-gray-500">← Klik di sini</span>
+           </div>
+          </div>
+         </div>
+        </div><!-- Step 4 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4 mb-4">
+         <div class="bg-blue-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 4-5: Dropdown Table Menu
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="bg-white border border-gray-300 rounded p-3 shadow-lg">
+           <div class="text-xs mb-2 font-semibold">
+            Insert Table
+           </div>
+           <div class="grid grid-cols-8 gap-1 mb-3">
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300 bg-blue-200"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+            <div class="w-4 h-4 border border-gray-300"></div>
+           </div>
+           <div class="text-xs text-center mb-2">
+            3 x 2 Table
+           </div>
+           <hr class="my-2">
+           <div class="text-xs space-y-1">
+            <div class="hover:bg-gray-100 p-1 rounded">
+             📋 Insert Table...
+            </div>
+            <div class="hover:bg-gray-100 p-1 rounded">
+             ✏️ Draw Table
+            </div>
+            <div class="hover:bg-gray-100 p-1 rounded">
+             📊 Excel Spreadsheet
+            </div>
+           </div>
+          </div>
+         </div>
+        </div><!-- Step 6 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4">
+         <div class="bg-blue-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 6: Hasil Tabel dan Formatting
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="mb-3">
+           <div class="flex space-x-2 text-xs mb-2"><span class="bg-blue-100 px-2 py-1 rounded">Table Design</span> <span class="bg-gray-100 px-2 py-1 rounded">Layout</span>
+           </div>
+           <div class="flex space-x-1 mb-3">
+            <div class="w-8 h-6 bg-blue-500 rounded text-xs"></div>
+            <div class="w-8 h-6 bg-green-500 rounded text-xs"></div>
+            <div class="w-8 h-6 bg-red-500 rounded text-xs"></div>
+            <div class="w-8 h-6 bg-purple-500 rounded text-xs"></div>
+           </div>
+          </div>
+          <table class="w-full border-collapse border border-gray-400 text-sm">
+           <thead>
+            <tr class="bg-blue-100">
+             <th class="border border-gray-400 px-3 py-2">No</th>
+             <th class="border border-gray-400 px-3 py-2">Nama Siswa</th>
+             <th class="border border-gray-400 px-3 py-2">Mata Pelajaran</th>
+             <th class="border border-gray-400 px-3 py-2">Nilai</th>
+            </tr>
+           </thead>
+           <tbody>
+            <tr>
+             <td class="border border-gray-400 px-3 py-2 text-center">1</td>
+             <td class="border border-gray-400 px-3 py-2">Ahmad Rizki</td>
+             <td class="border border-gray-400 px-3 py-2">Matematika</td>
+             <td class="border border-gray-400 px-3 py-2 text-center">85</td>
+            </tr>
+            <tr class="bg-gray-50">
+             <td class="border border-gray-400 px-3 py-2 text-center">2</td>
+             <td class="border border-gray-400 px-3 py-2">Siti Nurhaliza</td>
+             <td class="border border-gray-400 px-3 py-2">Bahasa Indonesia</td>
+             <td class="border border-gray-400 px-3 py-2 text-center">92</td>
+            </tr>
+            <tr>
+             <td class="border border-gray-400 px-3 py-2 text-center">3</td>
+             <td class="border border-gray-400 px-3 py-2">Budi Santoso</td>
+             <td class="border border-gray-400 px-3 py-2">IPA</td>
+             <td class="border border-gray-400 px-3 py-2 text-center">88</td>
+            </tr>
+           </tbody>
+          </table>
+         </div>
+        </div><!-- Tips Box -->
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mt-4">
+         <div class="flex">
+          <div class="text-yellow-400 mr-3">
+           💡
+          </div>
+          <div>
+           <h4 class="font-semibold text-yellow-800 mb-2">Tips Penting:</h4>
+           <ul class="text-sm text-yellow-700 space-y-1">
+            <li>• Gunakan Tab untuk navigasi cepat antar sel</li>
+            <li>• Klik kanan pada tabel untuk opsi tambahan</li>
+            <li>• Drag border untuk mengubah ukuran kolom</li>
+            <li>• Gunakan Table Design untuk style profesional</li>
+           </ul>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div><!-- Tutorial Excel -->
+     <div id="tutorial-excel" class="tutorial-content hidden">
+      <div class="grid lg:grid-cols-2 gap-8">
+       <div class="space-y-6">
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">1</span>
+          <h3 class="text-lg font-semibold text-green-800">Buka Microsoft Excel</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik ikon Microsoft Excel di desktop atau Start Menu</li>
+           <li>Pilih "Blank workbook" untuk file baru</li>
+           <li>Atau buka file Excel yang sudah ada dengan Ctrl+O</li>
+           <li>Pastikan worksheet siap untuk digunakan</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">2</span>
+          <h3 class="text-lg font-semibold text-green-800">Siapkan Data</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Mulai dari sel A1 untuk data pertama</li>
+           <li>Buat header di baris pertama (contoh: Nama, Umur, Kota)</li>
+           <li>Isi data di baris-baris berikutnya</li>
+           <li>Pastikan tidak ada baris kosong di tengah data</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">3</span>
+          <h3 class="text-lg font-semibold text-green-800">Pilih Range Data</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Cara:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik sel A1 (atau sel pertama data Anda)</li>
+           <li>Drag hingga sel terakhir yang berisi data</li>
+           <li>Atau klik A1, lalu tekan Ctrl+Shift+End</li>
+           <li>Pastikan semua data terseleksi (highlight biru)</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">4</span>
+          <h3 class="text-lg font-semibold text-green-800">Insert Table</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Metode 1 - Menu Insert:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik tab "Insert" pada ribbon</li>
+           <li>Klik tombol "Table" di grup Tables</li>
+           <li>Dialog "Create Table" akan muncul</li>
+          </ul>
+          <p><strong>Metode 2 - Shortcut (Lebih Cepat):</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Tekan Ctrl+T setelah memilih range</li>
+           <li>Dialog akan langsung muncul</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">5</span>
+          <h3 class="text-lg font-semibold text-green-800">Konfirmasi Pengaturan</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Di Dialog "Create Table":</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Pastikan range sudah benar (contoh: $A$1:$D$10)</li>
+           <li>✅ Centang "My table has headers" jika baris pertama adalah judul</li>
+           <li>❌ Jangan centang jika tidak ada header</li>
+           <li>Klik "OK" untuk membuat tabel</li>
+          </ul>
+         </div>
+        </div>
+        <div class="step-card bg-green-50 rounded-lg p-6 border-l-4 border-green-500">
+         <div class="flex items-center mb-3"><span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3">6</span>
+          <h3 class="text-lg font-semibold text-green-800">Manfaatkan Fitur Tabel</h3>
+         </div>
+         <div class="text-gray-700 space-y-2">
+          <p><strong>Fitur Otomatis yang Tersedia:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Filter dropdown di setiap header kolom</li>
+           <li>Sorting dengan klik header</li>
+           <li>Tab "Table Design" untuk mengubah style</li>
+           <li>Auto-expand saat menambah data baru</li>
+          </ul>
+          <p><strong>Cara Menggunakan:</strong></p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+           <li>Klik panah dropdown di header untuk filter</li>
+           <li>Gunakan tab "Table Design" untuk style</li>
+           <li>Tambah data di baris bawah, tabel akan otomatis meluas</li>
+          </ul>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gray-50 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-4 text-center text-green-800">🖼️ Ilustrasi Visual Lengkap</h3><!-- Step 1-2 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4 mb-4">
+         <div class="bg-green-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 1-2: Interface Excel &amp; Persiapan Data
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="bg-gray-100 p-2 rounded mb-2 text-xs">
+           <div class="flex justify-between items-center"><span>📊 Book1 - Microsoft Excel</span> <span>🔲 ⬜ ❌</span>
+           </div>
+          </div>
+          <div class="grid grid-cols-5 gap-1 text-xs mb-2">
+           <div class="bg-gray-200 p-1 text-center font-semibold"></div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            A
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            B
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            C
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            D
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            1
+           </div>
+           <div class="border p-1 bg-yellow-100 font-semibold">
+            Nama
+           </div>
+           <div class="border p-1 bg-yellow-100 font-semibold">
+            Umur
+           </div>
+           <div class="border p-1 bg-yellow-100 font-semibold">
+            Kota
+           </div>
+           <div class="border p-1 bg-yellow-100 font-semibold">
+            Skor
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            2
+           </div>
+           <div class="border p-1">
+            Budi
+           </div>
+           <div class="border p-1">
+            25
+           </div>
+           <div class="border p-1">
+            Jakarta
+           </div>
+           <div class="border p-1">
+            88
+           </div>
+           <div class="bg-gray-200 p-1 text-center font-semibold">
+            3
+           </div>
+           <div class="border p-1">
+            Ani
+           </div>
+           <div class="border p-1">
+            23
+           </div>
+           <div class="border p-1">
+            Bandung
+           </div>
+           <div class="border p-1">
+            95
+           </div>
+          </div>
+          <div class="text-xs text-center text-gray-600">
+           Data siap untuk dijadikan tabel
+          </div>
+         </div>
+        </div><!-- Step 3-4 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4 mb-4">
+         <div class="bg-green-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 3-4: Seleksi Data &amp; Insert Table
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="mb-3">
+           <div class="flex space-x-4 text-sm mb-2 border-b pb-2"><span class="text-gray-500">Home</span> <span class="bg-green-100 px-2 py-1 rounded font-semibold text-green-700">Insert</span> <span class="text-gray-500">Page Layout</span>
+           </div>
+           <div class="flex items-center space-x-2">
+            <div class="border-2 border-green-500 bg-green-50 px-3 py-2 rounded"><button class="bg-green-500 text-white px-3 py-1 rounded text-sm">📊 Table</button>
+            </div><span class="text-xs text-gray-500">← Klik atau tekan Ctrl+T</span>
+           </div>
+          </div>
+          <div class="bg-blue-100 border-2 border-blue-300 rounded p-2">
+           <div class="grid grid-cols-4 gap-1 text-xs">
+            <div class="bg-blue-200 p-1 font-semibold">
+             Nama
+            </div>
+            <div class="bg-blue-200 p-1 font-semibold">
+             Umur
+            </div>
+            <div class="bg-blue-200 p-1 font-semibold">
+             Kota
+            </div>
+            <div class="bg-blue-200 p-1 font-semibold">
+             Skor
+            </div>
+            <div class="bg-blue-200 p-1">
+             Budi
+            </div>
+            <div class="bg-blue-200 p-1">
+             25
+            </div>
+            <div class="bg-blue-200 p-1">
+             Jakarta
+            </div>
+            <div class="bg-blue-200 p-1">
+             88
+            </div>
+           </div>
+           <div class="text-xs text-center mt-1 text-blue-700">
+            Range A1:D3 terseleksi
+           </div>
+          </div>
+         </div>
+        </div><!-- Step 5 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4 mb-4">
+         <div class="bg-green-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 5: Dialog Create Table
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="bg-white border-2 border-gray-400 rounded p-4 shadow-lg max-w-xs mx-auto">
+           <div class="text-sm font-semibold mb-3 text-center">
+            Create Table
+           </div>
+           <div class="space-y-3">
+            <div><label class="text-xs text-gray-600">Where is the data for your table?</label> <input type="text" value="=$A$1:$D$3" class="w-full border border-gray-300 rounded px-2 py-1 text-xs bg-gray-50" readonly>
+            </div>
+            <div class="flex items-center space-x-2"><input type="checkbox" checked class="text-green-500"> <label class="text-xs">My table has headers</label>
+            </div>
+            <div class="flex space-x-2 justify-end"><button class="px-3 py-1 text-xs border border-gray-300 rounded">Cancel</button> <button class="px-3 py-1 text-xs bg-green-500 text-white rounded">OK</button>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div><!-- Step 6 Illustration -->
+        <div class="bg-white rounded-lg shadow-md p-4">
+         <div class="bg-green-600 text-white p-2 rounded-t text-sm font-semibold">
+          Langkah 6: Hasil Tabel Excel dengan Fitur
+         </div>
+         <div class="border-2 border-gray-200 p-3">
+          <div class="mb-3">
+           <div class="flex space-x-2 text-xs mb-2"><span class="bg-green-100 px-2 py-1 rounded">Table Design</span> <span class="bg-gray-100 px-2 py-1 rounded">Home</span>
+           </div>
+           <div class="flex space-x-1 mb-3">
+            <div class="w-6 h-4 bg-blue-500 rounded text-xs"></div>
+            <div class="w-6 h-4 bg-green-500 rounded text-xs"></div>
+            <div class="w-6 h-4 bg-orange-500 rounded text-xs"></div>
+            <div class="w-6 h-4 bg-purple-500 rounded text-xs"></div>
+           </div>
+          </div>
+          <table class="w-full text-sm border-collapse">
+           <thead>
+            <tr class="bg-blue-600 text-white">
+             <th class="border border-blue-700 px-2 py-1 relative">Nama <span class="absolute right-1 top-1 text-xs">▼</span></th>
+             <th class="border border-blue-700 px-2 py-1 relative">Umur <span class="absolute right-1 top-1 text-xs">▼</span></th>
+             <th class="border border-blue-700 px-2 py-1 relative">Kota <span class="absolute right-1 top-1 text-xs">▼</span></th>
+             <th class="border border-blue-700 px-2 py-1 relative">Skor <span class="absolute right-1 top-1 text-xs">▼</span></th>
+            </tr>
+           </thead>
+           <tbody>
+            <tr class="bg-blue-50">
+             <td class="border border-gray-300 px-2 py-1">Budi Santoso</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">25</td>
+             <td class="border border-gray-300 px-2 py-1">Jakarta</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">88</td>
+            </tr>
+            <tr class="bg-white">
+             <td class="border border-gray-300 px-2 py-1">Ani Wijaya</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">23</td>
+             <td class="border border-gray-300 px-2 py-1">Bandung</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">95</td>
+            </tr>
+            <tr class="bg-blue-50">
+             <td class="border border-gray-300 px-2 py-1">Citra Dewi</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">27</td>
+             <td class="border border-gray-300 px-2 py-1">Surabaya</td>
+             <td class="border border-gray-300 px-2 py-1 text-center">91</td>
+            </tr>
+           </tbody>
+          </table>
+          <div class="mt-2 text-xs text-gray-600 text-center">
+           ✨ Fitur Aktif: Filter (▼), Sorting, Auto-expand, Table Design
+          </div>
+         </div>
+        </div><!-- Tips Box -->
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mt-4">
+         <div class="flex">
+          <div class="text-yellow-400 mr-3">
+           💡
+          </div>
+          <div>
+           <h4 class="font-semibold text-yellow-800 mb-2">Tips Excel:</h4>
+           <ul class="text-sm text-yellow-700 space-y-1">
+            <li>• Ctrl+T adalah shortcut tercepat untuk membuat tabel</li>
+            <li>• Klik panah dropdown di header untuk filter data</li>
+            <li>• Tabel akan otomatis meluas saat menambah data</li>
+            <li>• Gunakan Table Design untuk mengubah warna dan style</li>
+            <li>• Formula akan otomatis menyesuaikan dengan struktur tabel</li>
+           </ul>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div><!-- Halaman 3: Kuis -->
+   <div id="page-kuis" class="page">
+    <div class="bg-white rounded-xl shadow-lg p-8">
+     <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">🧠 Kuis Interaktif</h2><!-- Progress Bar -->
+     <div class="mb-8">
+      <div class="flex justify-between items-center mb-2"><span class="text-sm font-medium text-gray-700">Progress</span> <span class="text-sm font-medium text-gray-700"><span id="current-question">1</span>/20</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+       <div id="progress-bar" class="progress-bar bg-blue-600 h-2 rounded-full" style="width: 5%"></div>
+      </div>
+     </div><!-- Quiz Container -->
+     <div id="quiz-container" class="mb-8"><!-- Questions will be loaded here -->
+     </div><!-- Navigation Buttons -->
+     <div class="flex justify-between items-center"><button id="prev-btn" onclick="previousQuestion()" class="px-6 py-3 bg-gray-300 text-gray-700 rounded-lg font-semibold hover:bg-gray-400 transition-colors disabled:opacity-50" disabled> ← Sebelumnya </button>
+      <div class="text-center">
+       <div id="score-display" class="hidden">
+        <div class="text-2xl font-bold text-green-600 mb-2">
+         🎉 Selamat!
+        </div>
+        <div class="text-lg">
+         Skor Anda: <span id="final-score" class="font-bold text-blue-600"></span>/20
+        </div>
+        <div class="text-sm text-gray-600 mt-2"><span id="score-message"></span>
+        </div>
+       </div>
+      </div><button id="next-btn" onclick="nextQuestion()" class="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-colors"> Selanjutnya → </button>
+     </div><!-- Restart Button -->
+     <div class="text-center mt-6"><button id="restart-btn" onclick="restartQuiz()" class="hidden px-6 py-3 bg-green-600 text-white rounded-lg font-semibold hover:bg-green-700 transition-colors"> 🔄 Mulai Ulang Kuis </button>
+     </div>
+    </div>
+   </div><!-- Footer -->
+   <footer class="text-center mt-8 text-gray-600">
+    <p id="footer-text">© 2024 Tutorial Microsoft Office - Belajar dengan mudah dan menyenangkan!</p>
+   </footer>
+  </div>
+  <script>
+        // Configuration object
+        const defaultConfig = {
+            main_title: "Tutorial Microsoft Word & Excel",
+            subtitle: "Panduan Lengkap Membuat Tabel",
+            footer_text: "© 2024 Tutorial Microsoft Office - Belajar dengan mudah dan menyenangkan!"
+        };
+
+        // Quiz data
+        const quizData = [
+            {
+                question: "Manakah langkah PERTAMA yang paling efektif untuk membuat tabel yang kompleks dengan banyak data di Microsoft Word?",
+                options: [
+                    "Langsung mengetik data tanpa struktur",
+                    "Merencanakan struktur tabel dan jumlah kolom/baris yang dibutuhkan",
+                    "Membuat tabel dengan ukuran maksimal terlebih dahulu",
+                    "Menggunakan template tabel yang sudah ada"
+                ],
+                correct: 1,
+                explanation: "Perencanaan struktur tabel sangat penting untuk efisiensi dan hasil yang optimal."
+            },
+            {
+                question: "Jika Anda ingin membuat tabel di Word dengan 15 kolom dan 25 baris, metode mana yang PALING tepat?",
+                options: [
+                    "Menggunakan grid dropdown pada menu Table",
+                    "Menggunakan opsi 'Insert Table' dengan input manual",
+                    "Membuat tabel kecil lalu menambah baris/kolom satu per satu",
+                    "Menggunakan fitur 'Draw Table'"
+                ],
+                correct: 1,
+                explanation: "Untuk tabel besar, opsi 'Insert Table' dengan input manual lebih efisien daripada grid dropdown yang terbatas."
+            },
+            {
+                question: "Dalam konteks analisis data, kapan sebaiknya menggunakan Excel dibandingkan Word untuk membuat tabel?",
+                options: [
+                    "Ketika tabel hanya berisi teks",
+                    "Ketika membutuhkan kalkulasi otomatis dan analisis data",
+                    "Ketika tabel akan dicetak dalam dokumen formal",
+                    "Ketika tabel memiliki kurang dari 5 kolom"
+                ],
+                correct: 1,
+                explanation: "Excel unggul dalam kalkulasi otomatis, formula, dan analisis data yang kompleks."
+            },
+            {
+                question: "Apa yang terjadi jika Anda menggunakan shortcut Ctrl+T di Excel pada range sel yang sudah berisi data?",
+                options: [
+                    "Data akan terhapus",
+                    "Akan membuat tabel baru di sheet berbeda",
+                    "Range tersebut akan dikonversi menjadi tabel Excel dengan fitur lengkap",
+                    "Tidak ada yang terjadi"
+                ],
+                correct: 2,
+                explanation: "Ctrl+T adalah shortcut untuk mengkonversi range data menjadi tabel Excel dengan fitur filter, sorting, dll."
+            },
+            {
+                question: "Mengapa penting untuk mencentang 'My table has headers' saat membuat tabel di Excel?",
+                options: [
+                    "Agar tabel terlihat lebih menarik",
+                    "Agar baris pertama tidak ikut ter-sort dan berfungsi sebagai filter header",
+                    "Agar tabel bisa dicetak dengan baik",
+                    "Agar file Excel lebih kecil"
+                ],
+                correct: 1,
+                explanation: "Header yang diidentifikasi dengan benar akan tetap di posisinya saat sorting dan berfungsi sebagai filter."
+            },
+            {
+                question: "Dalam skenario pembuatan laporan keuangan, fitur Excel mana yang PALING berguna dibandingkan Word?",
+                options: [
+                    "Kemampuan mengubah font",
+                    "Formula dan fungsi matematika otomatis",
+                    "Kemampuan menambah gambar",
+                    "Fitur spell check"
+                ],
+                correct: 1,
+                explanation: "Formula dan fungsi matematika Excel memungkinkan kalkulasi otomatis yang sangat penting dalam laporan keuangan."
+            },
+            {
+                question: "Jika Anda perlu membuat tabel yang akan diintegrasikan dengan teks naratif panjang, aplikasi mana yang lebih tepat?",
+                options: [
+                    "Excel, karena lebih powerful",
+                    "Word, karena lebih fleksibel dalam layout dokumen",
+                    "PowerPoint, karena lebih visual",
+                    "Notepad, karena lebih sederhana"
+                ],
+                correct: 1,
+                explanation: "Word lebih cocok untuk dokumen dengan kombinasi teks naratif dan tabel karena fleksibilitas layoutnya."
+            },
+            {
+                question: "Apa keuntungan utama menggunakan fitur 'Table Design' di Word setelah membuat tabel?",
+                options: [
+                    "Menambah lebih banyak kolom",
+                    "Mengubah data dalam tabel",
+                    "Memberikan formatting dan style profesional secara otomatis",
+                    "Menghapus tabel"
+                ],
+                correct: 2,
+                explanation: "Table Design menyediakan berbagai style dan formatting profesional yang dapat diterapkan dengan satu klik."
+            },
+            {
+                question: "Dalam Excel, apa yang membedakan 'range biasa' dengan 'tabel Excel' dalam hal fungsionalitas?",
+                options: [
+                    "Tidak ada perbedaan",
+                    "Tabel Excel memiliki fitur filter, sorting otomatis, dan referensi struktural",
+                    "Range biasa lebih cepat",
+                    "Tabel Excel hanya untuk data numerik"
+                ],
+                correct: 1,
+                explanation: "Tabel Excel memiliki fitur tambahan seperti filter otomatis, sorting, dan referensi struktural yang tidak dimiliki range biasa."
+            },
+            {
+                question: "Jika Anda ingin membuat tabel dengan bentuk tidak beraturan (merged cells) di Word, fitur apa yang harus digunakan?",
+                options: [
+                    "Insert Table biasa",
+                    "Draw Table atau merge cells setelah tabel dibuat",
+                    "Copy paste dari Excel",
+                    "Tidak bisa dilakukan di Word"
+                ],
+                correct: 1,
+                explanation: "Draw Table atau merge cells memungkinkan pembuatan tabel dengan bentuk tidak beraturan sesuai kebutuhan."
+            },
+            {
+                question: "Mengapa Excel lebih unggul untuk data yang akan sering diupdate dan dianalisis?",
+                options: [
+                    "Karena tampilannya lebih bagus",
+                    "Karena memiliki fitur auto-calculation, data validation, dan pivot table",
+                    "Karena file size lebih kecil",
+                    "Karena lebih mudah dipelajari"
+                ],
+                correct: 1,
+                explanation: "Fitur-fitur seperti auto-calculation, data validation, dan pivot table membuat Excel ideal untuk data dinamis."
+            },
+            {
+                question: "Dalam konteks kolaborasi tim, apa keuntungan menggunakan tabel Excel dibandingkan Word?",
+                options: [
+                    "Excel tidak bisa dibuka bersama-sama",
+                    "Excel memiliki fitur track changes yang lebih baik untuk data numerik",
+                    "Word lebih aman",
+                    "Tidak ada perbedaan"
+                ],
+                correct: 1,
+                explanation: "Excel memiliki fitur kolaborasi yang lebih baik untuk data numerik dan dapat menangani multiple users dengan baik."
+            },
+            {
+                question: "Jika Anda membuat tabel di Word dan ingin menggunakan data tersebut untuk perhitungan kompleks, apa solusi terbaik?",
+                options: [
+                    "Tetap menggunakan Word dengan formula sederhana",
+                    "Copy data ke Excel untuk perhitungan, lalu paste hasil ke Word",
+                    "Menggunakan kalkulator manual",
+                    "Menghindari perhitungan kompleks"
+                ],
+                correct: 1,
+                explanation: "Memanfaatkan kekuatan Excel untuk perhitungan kompleks lalu mengintegrasikan hasilnya ke Word adalah pendekatan terbaik."
+            },
+            {
+                question: "Apa yang harus dipertimbangkan saat memilih antara Word dan Excel untuk membuat tabel presentasi?",
+                options: [
+                    "Hanya ukuran file",
+                    "Tujuan akhir: apakah untuk dokumen naratif (Word) atau analisis data (Excel)",
+                    "Hanya preferensi personal",
+                    "Aplikasi mana yang lebih baru"
+                ],
+                correct: 1,
+                explanation: "Tujuan akhir penggunaan tabel menentukan aplikasi yang tepat: Word untuk dokumen, Excel untuk analisis."
+            },
+            {
+                question: "Dalam Excel, mengapa penting memahami konsep 'cell reference' saat membuat tabel?",
+                options: [
+                    "Untuk membuat tabel lebih colorful",
+                    "Untuk membuat formula yang akurat dan dapat diandalkan",
+                    "Untuk mempercepat typing",
+                    "Tidak penting"
+                ],
+                correct: 1,
+                explanation: "Cell reference adalah dasar pembuatan formula yang akurat dan memungkinkan perhitungan otomatis yang benar."
+            },
+            {
+                question: "Jika Anda perlu membuat tabel yang akan dikonversi ke format PDF untuk distribusi, pertimbangan apa yang paling penting?",
+                options: [
+                    "Menggunakan aplikasi yang menghasilkan PDF terkecil",
+                    "Memastikan formatting dan layout tabel tetap konsisten setelah konversi",
+                    "Menggunakan font yang paling umum",
+                    "Menghindari warna dalam tabel"
+                ],
+                correct: 1,
+                explanation: "Konsistensi formatting dan layout setelah konversi PDF sangat penting untuk distribusi yang profesional."
+            },
+            {
+                question: "Apa strategi terbaik untuk membuat tabel yang akan digunakan baik untuk cetak maupun presentasi digital?",
+                options: [
+                    "Membuat dua versi terpisah",
+                    "Menggunakan design yang clean, readable, dan responsive dengan contrast yang baik",
+                    "Hanya fokus pada versi cetak",
+                    "Menggunakan banyak warna"
+                ],
+                correct: 1,
+                explanation: "Design yang clean dan readable dengan contrast baik akan berfungsi optimal baik untuk cetak maupun digital."
+            },
+            {
+                question: "Dalam konteks big data, mengapa Excel memiliki keterbatasan dibandingkan database profesional?",
+                options: [
+                    "Excel tidak bisa menampilkan angka besar",
+                    "Excel memiliki limit baris (sekitar 1 juta) dan performa menurun pada dataset besar",
+                    "Excel tidak bisa menyimpan file",
+                    "Excel tidak mendukung formula"
+                ],
+                correct: 1,
+                explanation: "Excel memiliki keterbatasan teknis dalam menangani dataset yang sangat besar dan kompleks."
+            },
+            {
+                question: "Jika Anda membuat tabel di Word untuk laporan resmi, fitur mana yang paling penting untuk konsistensi?",
+                options: [
+                    "Menggunakan banyak warna",
+                    "Menggunakan Table Styles dan maintaining consistent formatting",
+                    "Membuat tabel sebesar mungkin",
+                    "Menggunakan font yang berbeda-beda"
+                ],
+                correct: 1,
+                explanation: "Table Styles dan formatting yang konsisten memberikan tampilan profesional dan mudah dibaca."
+            },
+            {
+                question: "Apa pertimbangan utama saat memutuskan struktur tabel untuk data yang akan berkembang seiring waktu?",
+                options: [
+                    "Membuat tabel sekecil mungkin",
+                    "Merancang struktur yang scalable dan mudah untuk menambah data baru",
+                    "Menggunakan warna yang menarik",
+                    "Menghindari header"
+                ],
+                correct: 1,
+                explanation: "Struktur yang scalable memungkinkan penambahan data baru tanpa merusak format dan fungsionalitas yang sudah ada."
+            }
+        ];
+
+        // Quiz state
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let score = 0;
+        let quizCompleted = false;
+
+        // Page navigation
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(`page-${pageId}`).classList.add('active');
+            
+            // Update navigation buttons
+            document.querySelectorAll('nav button').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white');
+                btn.classList.add('bg-gray-300', 'text-gray-700');
+            });
+            
+            document.getElementById(`nav-${pageId}`).classList.remove('bg-gray-300', 'text-gray-700');
+            document.getElementById(`nav-${pageId}`).classList.add('bg-blue-600', 'text-white');
+        }
+
+        // Tutorial navigation
+        function showTutorial(type) {
+            // Hide all tutorials
+            document.querySelectorAll('.tutorial-content').forEach(tutorial => {
+                tutorial.classList.add('hidden');
+            });
+            
+            // Show selected tutorial
+            document.getElementById(`tutorial-${type}`).classList.remove('hidden');
+            
+            // Update tab buttons
+            document.querySelectorAll('[id^="tab-"]').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'bg-green-600');
+                btn.classList.add('text-gray-600');
+            });
+            
+            const activeBtn = document.getElementById(`tab-${type}`);
+            activeBtn.classList.remove('text-gray-600');
+            if (type === 'word') {
+                activeBtn.classList.add('bg-blue-600', 'text-white');
+            } else {
+                activeBtn.classList.add('bg-green-600', 'text-white');
+            }
+        }
+
+        // Quiz functions
+        function loadQuestion() {
+            if (currentQuestionIndex >= quizData.length) {
+                showResults();
+                return;
+            }
+
+            const question = quizData[currentQuestionIndex];
+            const container = document.getElementById('quiz-container');
+            
+            container.innerHTML = `
+                <div class="bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg p-6 mb-6">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">
+                        Soal ${currentQuestionIndex + 1}: ${question.question}
+                    </h3>
+                    <div class="space-y-3">
+                        ${question.options.map((option, index) => `
+                            <div class="quiz-option border-2 border-gray-200 rounded-lg p-4 ${userAnswers[currentQuestionIndex] === index ? 'selected' : ''}" 
+                                 onclick="selectAnswer(${index})">
+                                <label class="flex items-center cursor-pointer">
+                                    <input type="radio" name="answer" value="${index}" class="mr-3" ${userAnswers[currentQuestionIndex] === index ? 'checked' : ''}>
+                                    <span class="text-gray-700">${String.fromCharCode(65 + index)}. ${option}</span>
+                                </label>
+                            </div>
+                        `).join('')}
+                    </div>
+                    ${userAnswers[currentQuestionIndex] !== undefined && quizCompleted ? `
+                        <div class="mt-4 p-4 rounded-lg ${userAnswers[currentQuestionIndex] === question.correct ? 'bg-green-100 border-green-300' : 'bg-red-100 border-red-300'} border">
+                            <p class="font-semibold ${userAnswers[currentQuestionIndex] === question.correct ? 'text-green-800' : 'text-red-800'}">
+                                ${userAnswers[currentQuestionIndex] === question.correct ? '✅ Benar!' : '❌ Salah!'}
+                            </p>
+                            <p class="text-gray-700 mt-2">
+                                <strong>Penjelasan:</strong> ${question.explanation}
+                            </p>
+                            ${userAnswers[currentQuestionIndex] !== question.correct ? `
+                                <p class="text-green-700 mt-2">
+                                    <strong>Jawaban yang benar:</strong> ${String.fromCharCode(65 + question.correct)}. ${question.options[question.correct]}
+                                </p>
+                            ` : ''}
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+
+            // Update progress
+            document.getElementById('current-question').textContent = currentQuestionIndex + 1;
+            document.getElementById('progress-bar').style.width = `${((currentQuestionIndex + 1) / quizData.length) * 100}%`;
+
+            // Update navigation buttons
+            document.getElementById('prev-btn').disabled = currentQuestionIndex === 0;
+            document.getElementById('next-btn').textContent = currentQuestionIndex === quizData.length - 1 ? 'Selesai' : 'Selanjutnya →';
+        }
+
+        function selectAnswer(answerIndex) {
+            if (quizCompleted) return;
+            
+            userAnswers[currentQuestionIndex] = answerIndex;
+            
+            // Update visual selection
+            document.querySelectorAll('.quiz-option').forEach((option, index) => {
+                option.classList.remove('selected');
+                if (index === answerIndex) {
+                    option.classList.add('selected');
+                }
+            });
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex === quizData.length - 1) {
+                finishQuiz();
+            } else {
+                currentQuestionIndex++;
+                loadQuestion();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion();
+            }
+        }
+
+        function finishQuiz() {
+            quizCompleted = true;
+            
+            // Calculate score
+            score = 0;
+            userAnswers.forEach((answer, index) => {
+                if (answer === quizData[index].correct) {
+                    score++;
+                }
+            });
+
+            // Show results
+            showResults();
+        }
+
+        function showResults() {
+            // Hide quiz navigation
+            document.getElementById('next-btn').style.display = 'none';
+            document.getElementById('prev-btn').style.display = 'none';
+            
+            // Show score
+            document.getElementById('score-display').classList.remove('hidden');
+            document.getElementById('final-score').textContent = score;
+            
+            // Show score message
+            const percentage = (score / quizData.length) * 100;
+            let message = '';
+            if (percentage >= 90) {
+                message = '🌟 Luar biasa! Anda menguasai materi dengan sangat baik!';
+            } else if (percentage >= 80) {
+                message = '👏 Bagus sekali! Pemahaman Anda sudah sangat baik!';
+            } else if (percentage >= 70) {
+                message = '👍 Cukup baik! Terus belajar untuk hasil yang lebih optimal!';
+            } else if (percentage >= 60) {
+                message = '📚 Perlu belajar lebih giat lagi. Jangan menyerah!';
+            } else {
+                message = '💪 Semangat! Ulangi materi dan coba lagi!';
+            }
+            document.getElementById('score-message').textContent = message;
+            
+            // Show restart button
+            document.getElementById('restart-btn').classList.remove('hidden');
+            
+            // Load first question with answers shown
+            currentQuestionIndex = 0;
+            loadQuestion();
+        }
+
+        function restartQuiz() {
+            // Reset quiz state
+            currentQuestionIndex = 0;
+            userAnswers = [];
+            score = 0;
+            quizCompleted = false;
+            
+            // Hide results
+            document.getElementById('score-display').classList.add('hidden');
+            document.getElementById('restart-btn').classList.add('hidden');
+            
+            // Show navigation buttons
+            document.getElementById('next-btn').style.display = 'block';
+            document.getElementById('prev-btn').style.display = 'block';
+            
+            // Load first question
+            loadQuestion();
+        }
+
+        // Element SDK implementation
+        async function onConfigChange(config) {
+            // Update main title
+            const titleElement = document.getElementById('main-title');
+            if (titleElement) {
+                titleElement.textContent = config.main_title || defaultConfig.main_title;
+            }
+            
+            // Update subtitle
+            const subtitleElement = document.getElementById('subtitle');
+            if (subtitleElement) {
+                subtitleElement.textContent = config.subtitle || defaultConfig.subtitle;
+            }
+            
+            // Update footer text
+            const footerElement = document.getElementById('footer-text');
+            if (footerElement) {
+                footerElement.textContent = config.footer_text || defaultConfig.footer_text;
+            }
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [],
+                borderables: [],
+                fontEditable: undefined,
+                fontSizeable: undefined
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["main_title", config.main_title || defaultConfig.main_title],
+                ["subtitle", config.subtitle || defaultConfig.subtitle],
+                ["footer_text", config.footer_text || defaultConfig.footer_text]
+            ]);
+        }
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Element SDK
+            if (window.elementSdk) {
+                window.elementSdk.init({
+                    defaultConfig: defaultConfig,
+                    onConfigChange: onConfigChange,
+                    mapToCapabilities: mapToCapabilities,
+                    mapToEditPanelValues: mapToEditPanelValues
+                });
+            }
+            
+            // Load first quiz question
+            loadQuestion();
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9988b48211e3b59c',t:'MTc2MjEzOTcwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
